@@ -1,73 +1,53 @@
 <div align="center">
 
-![Saim Bashir — software engineering and applied AI](assets/hero.svg)
+[![Saim Bashir — Software engineering and applied AI, continuously rotating network](assets/ember-hero.svg)](https://saimbashir.github.io/#top)
 
-**Software Engineering · Applied AI · Full-stack & mobile development**
+**Software engineering · Applied AI · Full-stack & mobile development**
 
-[Explore my portfolio](https://saimbashir.github.io/) · [Browse repositories](https://github.com/saimbashir?tab=repositories) · [GitHub activity](https://github.com/saimbashir#contribution-activity)
+[Interactive portfolio](https://saimbashir.github.io/) · [Public repositories](https://github.com/saimbashir?tab=repositories) · [Contribution activity](https://github.com/saimbashir#contribution-activity)
 
 </div>
 
 ## About
 
-I build practical software products while developing my skills in software engineering, AI systems and mobile development. My interests include adaptive learning, human-in-the-loop AI, reliable APIs, data-driven applications and thoughtful user interfaces.
+![01 — Engineering focus](assets/ember-about.svg)
 
-## Selected engineering projects
+I build practical software products while developing my skills in applied AI, full-stack systems and mobile development. My interests include adaptive learning, human-in-the-loop AI, reliable APIs, data-driven applications and thoughtful interfaces.
 
-| Project | What it demonstrates | Technologies |
-| :--- | :--- | :--- |
-| [**CampusPath AI**](https://github.com/saimbashir/CampusPath-AI) | Adaptive learning, assessment evidence, cited course retrieval and student knowledge models. | Python · FastAPI · PostgreSQL |
-| [**LifePilot AI**](https://github.com/saimbashir/LifePilot-AI) | Approval-first email copilot, OAuth integration, editable drafts and voice workflows. | React · TypeScript · Express · Gmail API |
-| [**SocietyOS**](https://github.com/saimbashir/SocietyOS-Web) | Role-aware community management, responsive dashboards and API-backed workflows. | React · Express · PostgreSQL |
-| [**CampusConnect**](https://github.com/saimbashir/CampusConnect-DB) | Relational database design, event registration, venue scheduling and SQL reporting. | JavaScript · SQL · Node.js |
+## Selected projects
 
-These repositories contain development and coursework projects. See each README for setup instructions, validation results and deployment limitations.
-
-## Engineering in motion
+![02 — Selected engineering work](assets/ember-projects.svg)
 
 <div align="center">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
-  <img src="assets/blip.webp" width="200" alt="Animated 3D robot from CampusPath AI">
-</picture>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
-  <img src="assets/mo.webp" width="200" alt="Animated 3D learning mascot from CampusPath AI">
-</picture>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
-  <img src="assets/tango.webp" width="200" alt="Animated 3D celebration mascot from CampusPath AI">
-</picture>
 
-*Character graphics from [CampusPath AI](https://github.com/saimbashir/CampusPath-AI) — a look at the playful side of my engineering projects.*
+[![CampusPath AI — Knowledge models, assessments and cited course retrieval.](assets/project-01.svg)](https://github.com/saimbashir/CampusPath-AI) [![LifePilot AI — Email summaries, editable drafts and human approval workflows.](assets/project-02.svg)](https://github.com/saimbashir/LifePilot-AI)
+ 
+[![SocietyOS — Role-aware community workflows and operational dashboards.](assets/project-03.svg)](https://github.com/saimbashir/SocietyOS-Web) [![CampusConnect — Event registration, venue planning and relational SQL reporting.](assets/project-04.svg)](https://github.com/saimbashir/CampusConnect-DB)
 
 </div>
+
+These are development and coursework projects. Each repository describes setup, validation and deployment limitations.
 
 ## Technical toolkit
 
-| Area | Technologies and practices |
-| :--- | :--- |
-| Languages | Python · JavaScript · TypeScript · C++ · Java · SQL |
-| Application development | FastAPI · React · Node.js · Express · React Native · Expo |
-| Applied AI | LLM integrations · retrieval-augmented generation · agent workflows · evaluation |
-| Data & delivery | PostgreSQL · SQLite · REST APIs · Git · testing · documentation |
+![03 — Technical toolkit](assets/ember-skills.svg)
+
+![Languages: Python, JavaScript, TypeScript, C++, Java, SQL. Frameworks: FastAPI, React, Node.js, Express, React Native, Expo. Applied AI: LLM APIs, RAG, agent workflows, evaluation. Data and delivery: PostgreSQL, SQLite, REST APIs, Git, testing, documentation.](assets/ember-toolkit.svg)
 
 ## Engineering approach
 
-![Engineering workflow: problem, design, implementation, validation, iteration](assets/workflow.svg)
+![04 — Engineering process](assets/ember-process.svg)
 
-I aim to make software understandable, testable and useful. My current learning priorities are reliable AI integrations, system design, performance and accessible user experiences.
+![Five-stage process: discover, design, implement, validate, iterate](assets/ember-workflow.svg)
 
-## Activity
+My priorities are understandable code, reliable AI integrations, system design, performance and accessible user experiences.
 
-My actual contribution history and repository activity are available directly on [GitHub](https://github.com/saimbashir#contribution-activity). Explore the code and documentation to see how the projects are built.
+## GitHub activity
+
+![05 — Development activity](assets/ember-activity.svg)
+
+[View actual contributions and repository activity](https://github.com/saimbashir#contribution-activity). The native GitHub contribution graph below reflects my real activity.
 
 ---
 
-<div align="center">
-
-**Build with purpose. Improve through evidence.**
-
-[View the interactive portfolio →](https://saimbashir.github.io/)
-
-</div>
+[![Build with purpose — explore the interactive portfolio](assets/ember-footer.svg)](https://saimbashir.github.io/)
