@@ -23,6 +23,26 @@ I build practical software products while developing my skills in software engin
 
 These repositories contain development and coursework projects. See each README for setup instructions, validation results and deployment limitations.
 
+## Engineering in motion
+
+<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
+  <img src="assets/blip.webp" width="200" alt="Animated 3D robot from CampusPath AI">
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
+  <img src="assets/mo.webp" width="200" alt="Animated 3D learning mascot from CampusPath AI">
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascots-static.svg">
+  <img src="assets/tango.webp" width="200" alt="Animated 3D celebration mascot from CampusPath AI">
+</picture>
+
+*Character graphics from [CampusPath AI](https://github.com/saimbashir/CampusPath-AI) — a look at the playful side of my engineering projects.*
+
+</div>
+
 ## Technical toolkit
 
 | Area | Technologies and practices |
